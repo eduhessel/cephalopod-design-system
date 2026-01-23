@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { cn } from "@/lib/utils";
 import { Header } from "@/components/layout/header";
 import { navigation } from "./navigation";
@@ -12,6 +12,7 @@ export default function StyleguideLayout({
     children: React.ReactNode;
 }) {
     const pathname = usePathname();
+    const router = useRouter();
 
     return (
         <div className="flex flex-col min-h-screen">
@@ -36,6 +37,7 @@ export default function StyleguideLayout({
                                         <li key={item.href}>
                                             <Link
                                                 href={item.href}
+                                                onMouseEnter={() => router.prefetch(item.href)}
                                                 className={cn(
                                                     "block px-3 py-2 rounded-md text-sm transition-colors",
                                                     pathname === item.href
@@ -54,7 +56,7 @@ export default function StyleguideLayout({
                 </aside>
 
                 {/* Main content - offset by sidebar width */}
-                <main className="flex-1 ml-64 overflow-auto bg-background">
+                <main className="flex-1 ml-64 overflow-auto bg-background animate-in fade-in slide-in-from-bottom-2 duration-300">
                     {children}
                 </main>
             </div>

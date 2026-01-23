@@ -5,6 +5,7 @@
         "declaration": true,
         "declarationMap": true,
         "emitDeclarationOnly": true,
+        "incremental": false,
         "outDir": "dist"
     },
     "include": [
