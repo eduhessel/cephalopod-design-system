@@ -66,16 +66,16 @@ const favs = [
 
 export default function SidebarPage() {
     return (
-        <div className="flex flex-col gap-8">
-            <div>
-                <h1 className="text-3xl font-bold">Sidebar</h1>
-                <p className="text-muted-foreground mt-2">
+        <div className="p-10 space-y-12">
+            <div className="space-y-2">
+                <h1 className="text-4xl font-bold tracking-tight">Sidebar</h1>
+                <p className="text-muted-foreground">
                     A composable, responsive sidebar component with support for desktop and mobile.
                 </p>
             </div>
 
             <section className="space-y-4">
-                <h2 className="text-xl font-semibold">Synergy Design (Customized)</h2>
+                <h2 className="text-xl font-semibold">Cephalopod</h2>
                 <div className="border rounded-xl overflow-hidden bg-background h-[800px] flex">
                     <SidebarProvider>
                         <Sidebar>
@@ -84,8 +84,8 @@ export default function SidebarPage() {
                                     <SidebarMenuItem>
                                         <SidebarHeaderBranding
                                             logo={LayoutDashboard}
-                                            title="Synergy"
-                                            subtitle="HR Management"
+                                            title="Cephalopod"
+                                            subtitle="Design System"
                                         />
                                     </SidebarMenuItem>
                                 </SidebarMenu>
