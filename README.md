@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="file:///C:/Users/E14/.gemini/antigravity/brain/a481a0cc-90f6-40e0-bf65-f528ef1783cd/cephalopod_logo_1769172631362.png" width="400" alt="Cephalopod Design System Logo" />
 
   # Cephalopod Design System
   
