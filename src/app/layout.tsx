@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Cephalopod Design System",
-  description: "A design system built with shadcn/ui",
+  description: "A Cephalopod design system",
 };
 
 export default function RootLayout({

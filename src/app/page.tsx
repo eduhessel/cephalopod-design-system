@@ -9,7 +9,6 @@ import {
   Shield,
   Layout,
   Code2,
-  Github,
   CheckCircle2,
   Copy
 } from "lucide-react"
@@ -42,12 +41,6 @@ export default function LandingPage() {
                 <Link href="/styleguide">
                   Explore Components
                   <ArrowRight className="ml-2 size-4 group-hover:translate-x-1 transition-transform" />
-                </Link>
-              </Button>
-              <Button variant="outline" size="lg" className="h-12 px-8 text-base" asChild>
-                <Link href="https://github.com/eduhessel/cephalopod-design-system" target="_blank" rel="noopener noreferrer">
-                  <Github className="mr-2 size-4" />
-                  Star on GitHub
                 </Link>
               </Button>
             </div>
