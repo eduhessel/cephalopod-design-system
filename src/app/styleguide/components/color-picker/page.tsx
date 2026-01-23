@@ -36,7 +36,7 @@ export default function ColorPickerPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { ColorPicker } from "@/components/forms/color-picker"
+                            <code>{`import { ColorPicker } from "cephalopod-design-system"
 
 const [color, setColor] = useState("#3b82f6")
 

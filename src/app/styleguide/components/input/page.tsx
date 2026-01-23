@@ -38,7 +38,7 @@ export default function InputPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Input } from "@/components/forms/input"
+                            <code>{`import { Input } from "cephalopod-design-system"
 import { Label } from "@/components/forms/label"
 
 <div className="grid w-full max-w-sm items-center gap-1.5">

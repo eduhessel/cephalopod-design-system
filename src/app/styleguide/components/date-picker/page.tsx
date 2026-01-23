@@ -26,7 +26,7 @@ export default function DatePickerPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { DatePicker } from "@/components/forms/date-picker"
+                            <code>{`import { DatePicker } from "cephalopod-design-system"
 
 <DatePicker />`}</code>
                         </pre>

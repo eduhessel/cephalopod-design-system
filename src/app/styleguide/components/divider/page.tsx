@@ -39,7 +39,7 @@ export default function DividerPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Separator } from "@/components/data-display/separator"
+                            <code>{`import { Separator } from "cephalopod-design-system"
 
 // Horizontal
 <Separator />

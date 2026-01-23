@@ -34,7 +34,7 @@ export default function CalendarPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Calendar } from "@/components/forms/calendar"
+                            <code>{`import { Calendar } from "cephalopod-design-system"
 
 const [date, setDate] = React.useState<Date | undefined>(new Date())
 

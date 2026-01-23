@@ -93,7 +93,7 @@ export default function DataTablePage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { DataTable } from "@/components/data-display/data-table"
+                            <code>{`import { DataTable } from "cephalopod-design-system"
 import { ColumnDef } from "@tanstack/react-table"
 
 const columns: ColumnDef<Payment>[] = [

@@ -43,7 +43,7 @@ export default function KbdPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Kbd } from "@/components/data-display/kbd"
+                            <code>{`import { Kbd } from "cephalopod-design-system"
 
 <div className="flex gap-1 items-center">
   <Kbd>⌘</Kbd>

@@ -40,7 +40,7 @@ export default function RatingPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Rating } from "@/components/data-display/rating"
+                            <code>{`import { Rating } from "cephalopod-design-system"
 
 const [value, setValue] = useState(3)
 

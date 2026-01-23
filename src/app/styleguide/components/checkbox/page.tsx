@@ -34,7 +34,7 @@ export default function CheckboxPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Checkbox } from "@/components/forms/checkbox"
+                            <code>{`import { Checkbox } from "cephalopod-design-system"
 import { Label } from "@/components/forms/label"
 
 <div className="flex items-center space-x-2">

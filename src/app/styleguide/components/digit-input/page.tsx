@@ -37,7 +37,7 @@ export default function DigitInputPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { DigitInput } from "@/components/forms/digit-input"
+                            <code>{`import { DigitInput } from "cephalopod-design-system"
 
 const [value, setValue] = useState("")
 

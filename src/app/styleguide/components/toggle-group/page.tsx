@@ -56,7 +56,7 @@ export default function ToggleGroupPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { ToggleGroup, ToggleGroupItem } from "@/components/actions/toggle-group"
+                            <code>{`import { ToggleGroup, ToggleGroupItem } from "cephalopod-design-system"
 import { Bold, Italic, Underline } from "lucide-react"
 
 <ToggleGroup type="multiple">

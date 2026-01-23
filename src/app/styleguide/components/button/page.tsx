@@ -59,7 +59,7 @@ export default function ButtonPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Button } from "@/components/actions/button"
+                            <code>{`import { Button } from "cephalopod-design-system"
 
 <Button variant="outline" size="lg">
   Click me

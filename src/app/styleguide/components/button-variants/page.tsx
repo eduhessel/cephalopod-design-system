@@ -73,7 +73,7 @@ export default function ButtonVariantsPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { ButtonGroup, CompactButton, FancyButton, LinkButton } from "@/components/button-variants"
+                            <code>{`import { ButtonGroup, CompactButton, FancyButton, LinkButton } from "cephalopod-design-system"
 
 // Button Group
 <ButtonGroup>

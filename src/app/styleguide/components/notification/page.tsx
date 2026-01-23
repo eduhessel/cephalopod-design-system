@@ -51,7 +51,7 @@ export default function NotificationPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Notification } from "@/components/feedback/notification"
+                            <code>{`import { Notification } from "cephalopod-design-system"
 
 <Notification
   title="Success"

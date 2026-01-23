@@ -30,7 +30,7 @@ export default function TextareaPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Textarea } from "@/components/forms/textarea"
+                            <code>{`import { Textarea } from "cephalopod-design-system"
 import { Label } from "@/components/forms/label"
 
 <div className="grid w-full gap-1.5">

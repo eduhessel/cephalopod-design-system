@@ -26,7 +26,7 @@ export default function SliderPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Slider } from "@/components/forms/slider"
+                            <code>{`import { Slider } from "cephalopod-design-system"
 
 <Slider defaultValue={[50]} max={100} step={1} />`}</code>
                         </pre>

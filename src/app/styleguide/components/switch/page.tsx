@@ -30,7 +30,7 @@ export default function SwitchPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Switch } from "@/components/forms/switch"
+                            <code>{`import { Switch } from "cephalopod-design-system"
 import { Label } from "@/components/forms/label"
 
 <div className="flex items-center space-x-2">

@@ -32,7 +32,7 @@ export default function SkeletonPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Skeleton } from "@/components/feedback/skeleton"
+                            <code>{`import { Skeleton } from "cephalopod-design-system"
 
 <div className="flex items-center space-x-4">
   <Skeleton className="h-12 w-12 rounded-full" />

@@ -36,7 +36,7 @@ export default function FileUploadPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { FileUpload } from "@/components/forms/file-upload"
+                            <code>{`import { FileUpload } from "cephalopod-design-system"
 
 <FileUpload 
   multiple 

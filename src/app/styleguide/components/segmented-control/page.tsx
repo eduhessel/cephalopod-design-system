@@ -53,7 +53,7 @@ export default function SegmentedControlPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { SegmentedControl } from "@/components/forms/segmented-control"
+                            <code>{`import { SegmentedControl } from "cephalopod-design-system"
 
 const options = [
   { label: "Daily", value: "daily" },

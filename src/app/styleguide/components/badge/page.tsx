@@ -53,7 +53,7 @@ export default function BadgePage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Badge } from "@/components/data-display/badge"
+                            <code>{`import { Badge } from "cephalopod-design-system"
 import { StatusBadge, Tag } from "@/components/badge-variants"
 
 // Base Badge

@@ -40,7 +40,7 @@ export default function RadioGroupPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Label } from "@/components/forms/label"
+                            <code>{`import { Label } from "cephalopod-design-system"
 import { RadioGroup, RadioGroupItem } from "@/components/forms/radio-group"
 
 <RadioGroup defaultValue="option-one">

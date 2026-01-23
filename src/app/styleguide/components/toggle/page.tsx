@@ -49,7 +49,7 @@ export default function TogglePage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Toggle } from "@/components/actions/toggle"
+                            <code>{`import { Toggle } from "cephalopod-design-system"
 import { Bold } from "lucide-react"
 
 <Toggle aria-label="Toggle bold">

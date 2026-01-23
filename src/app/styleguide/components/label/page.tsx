@@ -30,7 +30,7 @@ export default function LabelPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Label } from "@/components/forms/label"
+                            <code>{`import { Label } from "cephalopod-design-system"
 import { Input } from "@/components/forms/input"
 
 <div className="grid w-full max-w-sm items-center gap-1.5">

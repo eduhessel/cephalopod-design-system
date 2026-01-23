@@ -39,7 +39,7 @@ export default function BannerPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Banner } from "@/components/data-display/banner"
+                            <code>{`import { Banner } from "cephalopod-design-system"
 
 <Banner variant="success" title="Success" onClose={() => {}}>
   Your subscription has been renewed successfully.

@@ -42,7 +42,7 @@ export default function AlertPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Alert, AlertDescription, AlertTitle } from "@/components/feedback/alert"
+                            <code>{`import { Alert, AlertDescription, AlertTitle } from "cephalopod-design-system"
 import { Terminal } from "lucide-react"
 
 <Alert>

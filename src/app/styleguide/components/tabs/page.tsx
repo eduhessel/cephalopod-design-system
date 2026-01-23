@@ -108,7 +108,7 @@ export default function TabsPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/data-display/tabs"
+                            <code>{`import { Tabs, TabsContent, TabsList, TabsTrigger } from "cephalopod-design-system"
 
 <Tabs defaultValue="account">
   <TabsList>

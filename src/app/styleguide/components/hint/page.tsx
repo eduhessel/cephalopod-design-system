@@ -44,7 +44,7 @@ export default function HintPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Hint } from "@/components/typography/hint"
+                            <code>{`import { Hint } from "cephalopod-design-system"
 
 <div className="space-y-1">
   <Label>Email</Label>

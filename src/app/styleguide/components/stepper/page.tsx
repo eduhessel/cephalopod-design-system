@@ -62,7 +62,7 @@ export default function StepperPage() {
                     </CardHeader>
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
-                            <code>{`import { Stepper } from "@/components/data-display/stepper"
+                            <code>{`import { Stepper } from "cephalopod-design-system"
 
 const steps = [
   { title: "Step 1", description: "Desc 1" },
