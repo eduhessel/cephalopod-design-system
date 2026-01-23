@@ -45,6 +45,7 @@ export const navigation: NavSection[] = [
             { name: "Date Picker", href: "/styleguide/components/date-picker" },
             { name: "Digit Input", href: "/styleguide/components/digit-input" },
             { name: "File Upload", href: "/styleguide/components/file-upload" },
+            { name: "Sidebar", href: "/styleguide/components/sidebar" },
             { name: "Hint", href: "/styleguide/components/hint" },
         ],
     },
