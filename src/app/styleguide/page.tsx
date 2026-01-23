@@ -159,65 +159,6 @@ export default function StyleguidePage() {
                     <div className="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-primary-foreground text-xs">full</div>
                 </div>
             </section>
-
-            {/* Components */}
-            <section className="space-y-6">
-                <h2 className="text-2xl font-semibold">Components</h2>
-
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <div className="space-y-4">
-                        <h3 className="text-lg font-medium">Buttons</h3>
-                        <div className="flex flex-wrap gap-4">
-                            <Button>Default</Button>
-                            <Button variant="secondary">Secondary</Button>
-                            <Button variant="destructive">Destructive</Button>
-                            <Button variant="outline">Outline</Button>
-                            <Button variant="ghost">Ghost</Button>
-                            <Button variant="link">Link</Button>
-                        </div>
-                    </div>
-
-                    <div className="space-y-4">
-                        <h3 className="text-lg font-medium">Badges</h3>
-                        <div className="flex flex-wrap gap-4">
-                            <Badge>Default</Badge>
-                            <Badge variant="secondary">Secondary</Badge>
-                            <Badge variant="destructive">Destructive</Badge>
-                            <Badge variant="outline">Outline</Badge>
-                        </div>
-                    </div>
-
-                    <div className="space-y-4">
-                        <h3 className="text-lg font-medium">Alerts</h3>
-                        <Alert>
-                            <AlertTitle>Heads up!</AlertTitle>
-                            <AlertDescription>
-                                You can add components to your app using the cli.
-                            </AlertDescription>
-                        </Alert>
-                        <Alert variant="destructive">
-                            <AlertTitle>Error</AlertTitle>
-                            <AlertDescription>
-                                Your session has expired. Please log in again.
-                            </AlertDescription>
-                        </Alert>
-                    </div>
-
-                    <div className="space-y-4">
-                        <h3 className="text-lg font-medium">Radio Group</h3>
-                        <RadioGroup defaultValue="option-one">
-                            <div className="flex items-center space-x-2">
-                                <RadioGroupItem value="option-one" id="option-one" />
-                                <label htmlFor="option-one">Option One</label>
-                            </div>
-                            <div className="flex items-center space-x-2">
-                                <RadioGroupItem value="option-two" id="option-two" />
-                                <label htmlFor="option-two">Option Two</label>
-                            </div>
-                        </RadioGroup>
-                    </div>
-                </div>
-            </section>
         </div>
     );
 }

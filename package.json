@@ -2,7 +2,7 @@
   "name": "cephalopod-design-system",
   "version": "1.0.0",
   "description": "A premium, high-performance Design System built with Tailwind CSS v4 and Radix UI.",
-  "license": "MIT",
+  "license": "Proprietary",
   "private": false,
   "main": "dist/index.js",
   "module": "dist/index.mjs",

@@ -57,7 +57,7 @@ Update or create the following fields:
   "name": "@YOUR_NPM_SCOPE/design-system",
   "version": "1.0.0",
   "description": "Design System built with shadcn/ui",
-  "license": "MIT",
+  "license": "Proprietary",
   "private": false,
 
   "main": "dist/index.js",

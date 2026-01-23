@@ -131,3 +131,13 @@ Cephalopod follows a modular architecture:
 - `src/app/styleguide/`: Live styleguide pages for visual verification.
 
 ---
+
+## 📄 License
+
+Cephalopod Design System is provided under a **Source Available & Commercial License**. 
+
+- **Internal Use**: You can use the system for development and testing.
+- **Contributions**: Pull Requests are welcome!
+- **Commercial Use**: A commercial license is required for production use or for creating derivative products.
+
+See the [LICENSE](LICENSE) file for full details.
