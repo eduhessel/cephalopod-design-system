@@ -1,7 +1,7 @@
 "use client"
 
 import { Badge } from "@/components/data-display/badge";
-import { StatusBadge, Tag } from "@/components/badge-variants";
+import { StatusBadge, Tag } from "@/components/data-display/badge-variants";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/data-display/card";
 
 export default function BadgePage() {

@@ -9,6 +9,7 @@ import {
     SidebarGroupContent,
     SidebarGroupLabel,
     SidebarHeader,
+    SidebarHeaderBranding,
     SidebarInset,
     SidebarMenu,
     SidebarMenuButton,

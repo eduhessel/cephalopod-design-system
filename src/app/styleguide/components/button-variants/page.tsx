@@ -1,7 +1,7 @@
 "use client"
 
 import { Button } from "@/components/actions/button";
-import { ButtonGroup, CompactButton, FancyButton, LinkButton } from "@/components/button-variants";
+import { ButtonGroup, CompactButton, FancyButton, LinkButton } from "@/components/actions/button-variants";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/data-display/card";
 import { Plus, Mail, Trash } from "lucide-react";
 
