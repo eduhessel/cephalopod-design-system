@@ -73,7 +73,7 @@ export default function DrawerPage() {
   DrawerHeader,
   DrawerTitle,
   DrawerTrigger,
-} from "@/components/overlay/drawer"
+} from "cephalopod-design-system"
 
 <Drawer>
   <DrawerTrigger>Open</DrawerTrigger>
@@ -97,3 +97,4 @@ export default function DrawerPage() {
         </div>
     );
 }
+

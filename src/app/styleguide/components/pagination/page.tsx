@@ -65,7 +65,7 @@ export default function PaginationPage() {
   PaginationLink,
   PaginationNext,
   PaginationPrevious,
-} from "@/components/navigation/pagination"
+} from "cephalopod-design-system"
 
 <Pagination>
   <PaginationContent>
@@ -87,3 +87,4 @@ export default function PaginationPage() {
         </div>
     );
 }
+

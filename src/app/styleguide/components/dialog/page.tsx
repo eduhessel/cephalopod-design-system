@@ -74,7 +74,7 @@ export default function DialogPage() {
   DialogHeader,
   DialogTitle,
   DialogTrigger,
-} from "@/components/overlay/dialog"
+} from "cephalopod-design-system"
 
 <Dialog>
   <DialogTrigger>Open</DialogTrigger>
@@ -94,3 +94,4 @@ export default function DialogPage() {
         </div>
     );
 }
+

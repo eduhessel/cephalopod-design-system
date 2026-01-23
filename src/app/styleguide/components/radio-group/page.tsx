@@ -41,7 +41,7 @@ export default function RadioGroupPage() {
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
                             <code>{`import { Label } from "cephalopod-design-system"
-import { RadioGroup, RadioGroupItem } from "@/components/forms/radio-group"
+import { RadioGroup, RadioGroupItem } from "cephalopod-design-system"
 
 <RadioGroup defaultValue="option-one">
   <div className="flex items-center space-x-2">
@@ -60,3 +60,4 @@ import { RadioGroup, RadioGroupItem } from "@/components/forms/radio-group"
         </div>
     )
 }
+

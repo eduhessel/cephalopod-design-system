@@ -35,7 +35,7 @@ export default function CheckboxPage() {
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
                             <code>{`import { Checkbox } from "cephalopod-design-system"
-import { Label } from "@/components/forms/label"
+import { Label } from "cephalopod-design-system"
 
 <div className="flex items-center space-x-2">
   <Checkbox id="terms" />
@@ -48,3 +48,4 @@ import { Label } from "@/components/forms/label"
         </div>
     )
 }
+

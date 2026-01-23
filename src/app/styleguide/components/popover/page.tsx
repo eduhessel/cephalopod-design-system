@@ -85,7 +85,7 @@ export default function PopoverPage() {
   Popover,
   PopoverContent,
   PopoverTrigger,
-} from "@/components/overlay/popover"
+} from "cephalopod-design-system"
 
 <Popover>
   <PopoverTrigger>Open popover</PopoverTrigger>
@@ -100,3 +100,4 @@ export default function PopoverPage() {
         </div>
     );
 }
+

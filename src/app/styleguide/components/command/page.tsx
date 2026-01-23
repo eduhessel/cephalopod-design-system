@@ -91,7 +91,7 @@ export default function CommandPage() {
   CommandList,
   CommandSeparator,
   CommandShortcut,
-} from "@/components/overlay/command"
+} from "cephalopod-design-system"
 
 <Command>
   <CommandInput placeholder="Type a command or search..." />
@@ -111,3 +111,4 @@ export default function CommandPage() {
         </div>
     );
 }
+

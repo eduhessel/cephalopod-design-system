@@ -61,7 +61,7 @@ export default function CardPage() {
   CardFooter, 
   CardHeader, 
   CardTitle 
-} from "@/components/data-display/card"
+} from "cephalopod-design-system"
 
 <Card>
   <CardHeader>
@@ -82,3 +82,4 @@ export default function CardPage() {
         </div>
     )
 }
+

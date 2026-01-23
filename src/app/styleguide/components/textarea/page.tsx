@@ -31,7 +31,7 @@ export default function TextareaPage() {
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
                             <code>{`import { Textarea } from "cephalopod-design-system"
-import { Label } from "@/components/forms/label"
+import { Label } from "cephalopod-design-system"
 
 <div className="grid w-full gap-1.5">
   <Label htmlFor="message">Your message</Label>
@@ -44,3 +44,4 @@ import { Label } from "@/components/forms/label"
         </div>
     )
 }
+

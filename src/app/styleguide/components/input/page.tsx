@@ -39,7 +39,7 @@ export default function InputPage() {
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
                             <code>{`import { Input } from "cephalopod-design-system"
-import { Label } from "@/components/forms/label"
+import { Label } from "cephalopod-design-system"
 
 <div className="grid w-full max-w-sm items-center gap-1.5">
   <Label htmlFor="email">Email</Label>
@@ -52,3 +52,4 @@ import { Label } from "@/components/forms/label"
         </div>
     )
 }
+

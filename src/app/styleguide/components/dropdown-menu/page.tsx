@@ -94,7 +94,7 @@ export default function DropdownMenuPage() {
   DropdownMenuLabel,
   DropdownMenuSeparator,
   DropdownMenuTrigger,
-} from "@/components/overlay/dropdown-menu"
+} from "cephalopod-design-system"
 
 <DropdownMenu>
   <DropdownMenuTrigger>Open</DropdownMenuTrigger>
@@ -114,3 +114,4 @@ export default function DropdownMenuPage() {
         </div>
     );
 }
+

@@ -57,7 +57,7 @@ export default function AccordionPage() {
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
-} from "@/components/data-display/accordion"
+} from "cephalopod-design-system"
 
 <Accordion type="single" collapsible>
   <AccordionItem value="item-1">
@@ -74,3 +74,4 @@ export default function AccordionPage() {
         </div>
     )
 }
+

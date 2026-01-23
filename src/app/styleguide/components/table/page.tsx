@@ -91,7 +91,7 @@ export default function TablePage() {
   TableHead,
   TableHeader,
   TableRow,
-} from "@/components/data-display/table"
+} from "cephalopod-design-system"
 
 <Table>
   <TableHeader>
@@ -114,3 +114,4 @@ export default function TablePage() {
         </div>
     )
 }
+

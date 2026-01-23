@@ -43,8 +43,8 @@ export default function SonnerPage() {
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
                             <code>{`import { toast } from "sonner"
-import { Button } from "@/components/actions/button"
-import { Toaster } from "@/components/feedback/sonner"
+import { Button } from "cephalopod-design-system"
+import { Toaster } from "cephalopod-design-system"
 
 <Button
   variant="outline"
@@ -68,3 +68,4 @@ import { Toaster } from "@/components/feedback/sonner"
         </div>
     )
 }
+

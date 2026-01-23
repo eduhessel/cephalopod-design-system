@@ -54,7 +54,7 @@ export default function SelectPage() {
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@/components/forms/select"
+} from "cephalopod-design-system"
 
 <Select>
   <SelectTrigger className="w-[180px]">
@@ -72,3 +72,4 @@ export default function SelectPage() {
         </div>
     )
 }
+

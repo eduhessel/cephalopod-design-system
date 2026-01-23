@@ -90,7 +90,7 @@ export default function TooltipPage() {
   TooltipContent,
   TooltipProvider,
   TooltipTrigger,
-} from "@/components/overlay/tooltip"
+} from "cephalopod-design-system"
 
 <TooltipProvider>
   <Tooltip>
@@ -107,3 +107,4 @@ export default function TooltipPage() {
         </div>
     );
 }
+

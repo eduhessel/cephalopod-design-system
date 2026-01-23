@@ -12,6 +12,7 @@ export const navigation: NavSection[] = [
     {
         title: "Foundation",
         items: [
+            { name: "Installation", href: "/styleguide/installation" },
             { name: "Design Tokens", href: "/styleguide" },
         ],
     },

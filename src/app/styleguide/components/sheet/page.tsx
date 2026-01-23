@@ -56,7 +56,7 @@ export default function SheetPage() {
   SheetHeader,
   SheetTitle,
   SheetTrigger,
-} from "@/components/overlay/sheet"
+} from "cephalopod-design-system"
 
 <Sheet>
   <SheetTrigger>Open</SheetTrigger>
@@ -76,3 +76,4 @@ export default function SheetPage() {
         </div>
     )
 }
+

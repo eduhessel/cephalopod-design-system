@@ -52,3 +52,4 @@ const [color, setColor] = useState("#3b82f6")
         </div>
     );
 }
+

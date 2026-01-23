@@ -78,7 +78,7 @@ export default function BreadcrumbShowcasePage() {
   BreadcrumbList,
   BreadcrumbPage,
   BreadcrumbSeparator,
-} from "@/components/navigation/breadcrumb"
+} from "cephalopod-design-system"
 
 <Breadcrumb>
   <BreadcrumbList>
@@ -98,3 +98,4 @@ export default function BreadcrumbShowcasePage() {
         </div>
     );
 }
+

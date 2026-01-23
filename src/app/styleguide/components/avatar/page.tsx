@@ -82,7 +82,7 @@ export default function AvatarPage() {
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
                             <code>{`import { Avatar, AvatarFallback, AvatarImage } from "cephalopod-design-system"
-import { AvatarGroup } from "@/components/data-display/avatar-group"
+import { AvatarGroup } from "cephalopod-design-system"
 
 // Single Avatar
 <Avatar>
@@ -104,3 +104,4 @@ import { AvatarGroup } from "@/components/data-display/avatar-group"
         </div>
     );
 }
+

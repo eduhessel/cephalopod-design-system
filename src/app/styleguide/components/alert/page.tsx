@@ -59,3 +59,4 @@ import { Terminal } from "lucide-react"
         </div>
     )
 }
+

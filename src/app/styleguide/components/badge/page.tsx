@@ -54,7 +54,7 @@ export default function BadgePage() {
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
                             <code>{`import { Badge } from "cephalopod-design-system"
-import { StatusBadge, Tag } from "@/components/badge-variants"
+import { StatusBadge, Tag } from "cephalopod-design-system"
 
 // Base Badge
 <Badge variant="outline">Outline</Badge>
@@ -71,3 +71,4 @@ import { StatusBadge, Tag } from "@/components/badge-variants"
         </div>
     );
 }
+

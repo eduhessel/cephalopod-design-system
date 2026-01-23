@@ -110,3 +110,4 @@ const columns: ColumnDef<Payment>[] = [
         </div>
     );
 }
+

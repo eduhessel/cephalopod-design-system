@@ -45,7 +45,7 @@ export default function ProgressPage() {
                     <CardContent>
                         <pre className="p-4 bg-muted rounded-md overflow-x-auto">
                             <code>{`import { Progress } from "cephalopod-design-system"
-import { ProgressCircle } from "@/components/data-display/progress-circle"
+import { ProgressCircle } from "cephalopod-design-system"
 
 // Progress Bar
 <Progress value={66} />
@@ -59,3 +59,4 @@ import { ProgressCircle } from "@/components/data-display/progress-circle"
         </div>
     );
 }
+
